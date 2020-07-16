@@ -67,6 +67,8 @@ $ vagrant mt-dev exec-mysql
 * コマンドラインから指定する場合には（ -e オプションではなく） SQL= で指定する。
 
 ```
+$ vagrant mt-dev mt-shell CMD='./tools/upgrade --username Melody --password password --nickname Melody --email test@example.com --preferred_language ja --site_name "First Website" --site_url http://192.168.7.25/ --site_path /var/www/html --site_timezone 9 --site_theme rainier --use_system_email 1' # install MT6
+$ vagrant mt-dev mt-shell CMD='./tools/upgrade --username Melody --password password --nickname Melody --email test@example.com --preferred_language ja --use_system_email 1' # install MT7
 $ vagrant mt-dev exec-mysql SQL='CREATE DATABASE mt /*!40100 DEFAULT CHARACTER SET utf8 */'
 ```
 
