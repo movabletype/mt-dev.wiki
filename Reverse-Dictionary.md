@@ -108,7 +108,7 @@ docker 環境があれば、 mt-dev を利用しなくても docker のみでも
 
 ```bash
 $ cd $MT_HOME
-$ docker run --name mt-test -t --rm --entrypoint '' -v `pwd`:/mt -w /mt movabletype/test:perl-5.28 prove -j4 -PMySQLPool=MT::Test::Env -It/lib t/*.t
+$ docker run --name mt-test -t --rm --entrypoint '' -v $PWD:/mt -w /mt movabletype/test:perl-5.28 prove -j4 -PMySQLPool=MT::Test::Env -It/lib t/*.t
 ```
 
 ##### vagrant 環境の場合
