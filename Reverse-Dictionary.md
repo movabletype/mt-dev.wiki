@@ -99,3 +99,30 @@ $ vagrant mt-dev mt-shell # これで環境に入る
 # curl -o local/lib/perl5/LWP/UserAgent/Local.pm https://raw.githubusercontent.com/movabletype/movabletype/master/t/lib/LWP/UserAgent/Local.pm
 # perl -Ilocal/lib/perl5 ./tools/rebuild-pages ... # オプションを指定する
 ```
+
+#### テストを実行する
+
+##### 本体部分のテストの場合
+
+docker 環境があれば、 mt-dev を利用しなくても docker のみでも実行できます。
+
+```bash
+$ cd $MT_HOME
+$ docker run --name mt-test -t --rm --entrypoint '' -v `pwd`:/mt -w /mt movabletype/test:perl-5.28 prove -j4 -PMySQLPool=MT::Test::Env -It/lib t/*.t
+```
+
+##### vagrant 環境の場合
+
+```bash
+$ vagrant mt-dev up UP_ARGS='-d mt' # 任意のオプションをつける
+$ vagrant mt-dev mt-shell ARGS="exec mt prove -j4 -PMySQLPool=MT::Test::Env -It/lib t/*.t"
+```
+
+##### docker 環境の場合
+
+```bash
+$ make up UP_ARGS='-d mt' # 任意のオプションをつける
+$ make mt-shell ARGS="exec mt prove -j4 -PMySQLPool=MT::Test::Env -It/lib t/*.t"
+# または
+$ docker exec -t mt_mt_1 prove -j4 -PMySQLPool=MT::Test::Env -It/lib t/*.t
+```
