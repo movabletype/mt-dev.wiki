@@ -4,24 +4,26 @@
 
 |alias name|image name|base image|Perl|Default|
 |-|-|-|-|:-:|
-|5.28|movabletype/test:perl-5.28|debian:buster|*5.28.1*||
+|5.28|movabletype/test:perl-5.28|debian:buster|5.28.1||
 |5.30|movabletype/test:perl-5.30|fedora:32|5.30.3||
 |5.32|movabletype/test:perl-5.32|debian:bullseye|5.32.1||
 |5.34|movabletype/test:perl-5.34|fedora:35|5.34.1||
 |5.36|movabletype/test:perl-5.36|fedora:37|5.36.1||
-|5.38|movabletype/test:perl-5.38|fedora:39|5.38.2||
+|5.38|movabletype/test:perl-5.38|fedora:39|*5.38.2*|*|
 |5.40|movabletype/test:perl-5.40|fedora:41|5.40.0||
 
 ## PHP
 
-`vagrant mt-dev up PHP=5.6` もしくは、resipeで、 `php: 5.6` のように指定できるバージョン一覧 （alias name列の文字列を指定する）
+`vagrant mt-dev up PHP=8.2` もしくは、resipeで、 `php: 8.2` のように指定できるバージョン一覧 （alias name列の文字列を指定する）
 
 |alias name|image name|base image|PHP|Default|
 |-|-|-|-|:-:|
-|5.3|movabletype/test:php-5.3|centos:6|*5.3.3*||
-|5.6|movabletype/test:php-5.6|debian:jessie|*5.6.40*||
-|7.3|movabletype/test:php-7.3|fedora:31|7.3.15|*|
-|7.4|movabletype/test:php-7.4|ubuntu:focal|*7.4.3*||
+|7.3|movabletype/test:php-7.3|debian:buster|7.3.31||
+|7.4|movabletype/test:php-7.4|fedora:32|7.4.19||
+|8.0|movabletype/test:php-8.0|fedora:35|8.0.26||
+|8.1|movabletype/test:php-8.1|fedora:37|8.1.25||
+|8.2|movabletype/test:php-8.2|fedora:39|8.2.14||
+|8.3|movabletype/test:php-8.3|fedora:40|*8.3.12*|*|
 
 ## MySQL/MariaDB
 
