@@ -1,13 +1,16 @@
 ## perl
 
-`vagrant mt-dev up PERL=5.20` もしくは、resipeで、 `perl: 5.20` のように指定できるバージョン一覧 （alias name列の文字列を指定する）
+`vagrant mt-dev up PERL=5.40` もしくは、resipeで、 `perl: 5.40` のように指定できるバージョン一覧 （alias name列の文字列を指定する）
 
 |alias name|image name|base image|Perl|Default|
 |-|-|-|-|:-:|
-|5.10|movabletype/test:perl-5.10|centos:6|*5.10.1*||
-|5.20|movabletype/test:perl-5.20|debian:jessie|5.20.2||
-|5.28|movabletype/test:perl-5.28|debian:buster|*5.28.1*|*|
-|5.30|movabletype/test:perl-5.30|fedora:31|5.30.1||
+|5.28|movabletype/test:perl-5.28|debian:buster|*5.28.1*||
+|5.30|movabletype/test:perl-5.30|fedora:32|5.30.3||
+|5.32|movabletype/test:perl-5.32|debian:bullseye|5.32.1||
+|5.34|movabletype/test:perl-5.34|fedora:35|5.34.1||
+|5.36|movabletype/test:perl-5.36|fedora:37|5.36.1||
+|5.38|movabletype/test:perl-5.38|fedora:39|5.38.2||
+|5.40|movabletype/test:perl-5.40|fedora:41|5.40.0||
 
 ## PHP
 
