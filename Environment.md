@@ -33,7 +33,7 @@ utf8mb4 はどのイメージでも利用可能。
 
 |image name|Default|
 |-|:-:|
-|mariadb:10.5.27||
+|mariadb:10.5.2||
 |mysql:9.1.0||
 |mysql:8.0.32|*|
 |mysql:5.7.29||
