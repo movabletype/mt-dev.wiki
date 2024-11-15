@@ -34,6 +34,6 @@ utf8mb4 はどのイメージでも利用可能。
 |image name|Default|
 |-|:-:|
 |mariadb:10.5.1||
-|mysql:8.0.19||
-|mysql:8.0.24||
-|mysql:5.7.29|*|
+|mysql:9.1.0||
+|mysql:8.0.32|*|
+|mysql:5.7.29||
