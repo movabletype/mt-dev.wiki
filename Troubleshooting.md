@@ -39,3 +39,10 @@ $ vagrant mt-dev copy-ssh-key ~/.ssh/id_rsa
 macOS Catalinaで実行する場合には以下の点に注意する
 
 * ~/Documents や ~/Desktop は使わない。別の場所にmt-devをチェックアウトする
+
+## Docker Desktop for Mac
+
+Apple SiliconのMacでDocker Desktop for Macを使う場合には以下の点に注意する
+
+* デフォルトのdocker imageを使う場合、platformがx86なので、「Use Rosetta for x86_64/amd64 emulation on Apple Silicon」にチェックを入れる
+    * ![CleanShot 2025-05-08 at 11 06 46@2x](https://github.com/user-attachments/assets/347aa9d9-c6d0-4026-896a-779d95fa36db)
