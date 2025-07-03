@@ -24,6 +24,7 @@
 |8.1|movabletype/test:php-8.1|fedora:37|8.1.25||
 |8.2|movabletype/test:php-8.2|fedora:39|8.2.14||
 |8.3|movabletype/test:php-8.3|fedora:40|*8.3.12*|*|
+|8.4|movabletype/test:php-8.4|fedora:42|8.4.8||
 
 ## MySQL/MariaDB
 
